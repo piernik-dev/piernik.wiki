@@ -5,3 +5,12 @@ Configure main piernik repo as a source of updates:
 
 Synchronize local master branch with main repo: 
 `git pull piernik_main master`
+
+### Cherrypicking
+1. `git log --pretty=oneline`
+1. `git cherry-pick HASH`
+
+### Tracking remote branch
+1. `git remote add gawrysz  https://github.com/gawrysz/piernik`
+1. `git fetch gawrysz`
+1. `git checkout --track gawrysz/int64`
