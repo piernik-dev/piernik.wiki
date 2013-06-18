@@ -21,3 +21,5 @@ Synchronize local master branch with main repo:
 1. `git pull piernik master`
 1. `git checkout fargo`
 1. `git rebase master`
+
+### [[Missing features]]
