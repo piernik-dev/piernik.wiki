@@ -13,7 +13,7 @@ Synchronize local master branch with main repo:
 ### Tracking remote branch
 1. `git remote add gawrysz  https://github.com/gawrysz/piernik`
 1. `git fetch gawrysz`
-1. `git checkout --track gawrysz/int64`
+1. `git checkout --track gawrysz/somewhat_interesting_branch`
 
 ### Updating branch with changes from master (possibly other branch)
 (assumes that `piernik_main` is a remote for https://github.com/piernik-dev/piernik)
