@@ -25,8 +25,9 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Look what other people have contributed.
 * Accept pull request if you're pretty sure it is good.
 * Delete branches which were used for already accepted pull requests:
-    * remote: either click on the pull request's page or `git git push origin :merged_feature`
+    * remote: either click on the pull request's page or `git git push origin :merged_feature`.
     * local: `git branch -d merged_feature` (after you've merged from main piernik repository, see next chapter).
+    * delete other's deleted branches: `git fetch -p`, `git remote prune repo_name`
 
 ### Merge upstream
 * Switch to main branch in your working copy: `git checkout master`.
@@ -37,9 +38,9 @@ We suggest to follow the guidelines below to make all our lives easier while dev
     * Tip: `git commit --amend` is allowed as long as you haven't pushed this branch yet.
 
 ### Use your branches that are not yet merged to the main Piernik tree
-* (Preferred) swith to your `master` branch: `git checkout master`. You can also start from the branch that is mostly related to the work, you're plan to do.
+* (Preferred) switch to your `master` branch: `git checkout master`. You can also start from the branch that is mostly related to the work, you're plan to do.
 * Create new branch: `git checkout -b amazing_stuff`.
-* Merge ppropriate branches: `git merge feature_or_issue [ bugfix_1 [...] ]` (add `master` here if your branch has been started from some other branch).
+* Merge appropriate branches: `git merge feature_or_issue [ bugfix_1 [...] ]` (add `master` here if your branch has been started from some other branch).
 * Continue until ready, then issue a pull request.
 
 ### Undoing things
@@ -47,7 +48,7 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Undoing `git commit` (or `git merge` or other commiting commands) ...
 
 ### Tips and tricks
-* use [aliases](https://git.wiki.kernel.org/index.php/Aliases) or [shell completions](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) for git commands. Note that `git-completion.bash` may already exist somewhere in your Linux distribution.
+* Use [aliases](https://git.wiki.kernel.org/index.php/Aliases) or [shell completions](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) for git commands. Note that `git-completion.bash` may already exist somewhere in your Linux distribution.
 * Print current branch in your prompt: add `$(__git_ps1)` somewhere to `$PS1` in your `.bashrc` if you use `git-completion.bash`
 * `gitk --all` will show you graph of all commits with local and remote branches as well as stashes.
 * `git log` can also print graphs when called with appropriate switches.
