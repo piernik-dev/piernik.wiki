@@ -22,22 +22,25 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Tip: you can leave a comment in your pull request `test this please` to trigger Jenkins to redo tests without new commits.
 
 ### Review pull requests
-* Look what other people have contributed
-* accept pull requests if you're pretty sure it is good
-* delete branches which were used for pull requests (both remote and local)
+* Look what other people have contributed.
+* Accept pull request if you're pretty sure it is good.
+* Delete branches which were used for already accepted pull requests:
+    * remote: either click on the pull request's page or `git git push origin :merged_feature`
+    * local: `git branch -d merged_feature` (after you've merged from main piernik repository, see next chapter).
 
-### Merge upsteram
-* `git checkout master`
-* `git pull piernik_main master`
-* `git checkout unfinished_feature`
-* `git merge master` or `git rebase master` if haven't pushed 
-* `git commit --amend` allowed as long as you haven't pushed
+### Merge upstream
+* Switch to main branch in your working copy: `git checkout master`.
+* Merge what was accepted in the main Piernik repository: `git pull piernik_main master`.
+* If you have some work-in-progress, you may want to adapt it to the updated `master` branch:
+    * Checkout it: `git checkout unfinished_feature`.
+    * Merge with `master` branch: `git merge master` (or `git rebase master` if haven't pushed this branch yet).
+    * Tip: `git commit --amend` is allowed as long as you haven't pushed this branch yet.
 
 ### Use your branches that are not yet merged to the main Piernik tree
-* `git checkout master`
-* `git checkout -b amazing_stuff`
-* `git merge feature_or_issue [ bugfix_1 [...] ]`
-* continue until ready
+* (Preferred) swith to your `master` branch: `git checkout master`. You can also start from the branch that is mostly related to the work, you're plan to do.
+* Create new branch: `git checkout -b amazing_stuff`.
+* Merge ppropriate branches: `git merge feature_or_issue [ bugfix_1 [...] ]` (add `master` here if your branch has been started from some other branch).
+* Continue until ready, then issue a pull request.
 
 ### Undoing things
 * Undoing `git add` ...
