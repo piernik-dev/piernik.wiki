@@ -25,7 +25,7 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Look what other people have contributed.
 * Accept pull request if you're pretty sure it is good.
 * Delete branches which were used for already accepted pull requests:
-    * remote: either click on the pull request's page or `git git push origin :merged_feature`.
+    * remote: either click on the pull request's page or `git push origin :merged_feature`.
     * local: `git branch -d merged_feature` (after you've merged from main piernik repository, see next chapter).
     * delete branches deleted by others: `git fetch -p`, `git remote prune repo_name`.
 
@@ -52,7 +52,7 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Print current branch in your prompt: add `$(__git_ps1)` somewhere to `$PS1` in your `.bashrc` if you use `git-completion.bash`
 * `gitk --all` will show you graph of all commits with local and remote branches as well as stashes.
 * `git log` can also print graphs when called with appropriate switches.
-* Use [`git stash save "unfinished_work"`](http://git-scm.com/book/en/Git-Tools-Stashing) when you'r not ready to commit and want to save your work-in-progress. Stash is also useful if you're not sure to which branch you want to commit some particular changeset.
+* Use [`git stash save "unfinished_work"`](http://git-scm.com/book/en/Git-Tools-Stashing) when you're not ready to commit and want to save your work-in-progress. Stash is also useful if you're not sure to which branch you want to commit some particular changeset.
 * Use [`git bisect`](https://www.kernel.org/pub/software/scm/git/docs/git-bisect.html) to find when something was broken if you know it was working long, long time ago and hasn't been checked by tests run by Jenkins.
 * Use `git cherry-pick` if you think there is something valuable in an rejected pull request or an abandoned branch.
 * Use private branch (say `git checkout amazing_stuff; git checkout -b amazing_stuff_DEBUG`) to keep pieces of code used for debugging (i.e. extra write statements), rebase it whenever you commit to the main branch, delete after you've done with the main branch.
