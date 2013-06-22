@@ -6,6 +6,8 @@ Configure main piernik repo as a source of updates:
 Synchronize local master branch with main repo: 
 `git pull piernik_main master`
 
+See our [[Workflow]] page for more details.
+
 ### Cherrypicking
 1. `git log --pretty=oneline`
 1. `git cherry-pick HASH`
