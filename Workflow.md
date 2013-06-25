@@ -44,7 +44,8 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Continue until ready, then issue a pull request.
 
 ### Undoing things
-* Undoing `git add` ...
+* Undo local modifications that are not staged: `git checkout modified_file`.
+* Undoing `git add`: `git unstage staged_file`.
 * Undoing `git commit` (or `git merge` or other commiting commands) ...
 
 ### Tips and tricks
