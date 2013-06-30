@@ -28,7 +28,7 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Delete branches which were used for already accepted pull requests:
     * remote: either click on the pull request's page or `git push origin :merged_feature`.
     * local: `git branch -d merged_feature` (after you've merged from main piernik repository, see next chapter).
-    * delete branches deleted by others: `git fetch -p`, `git remote prune repo_name`.
+    * delete branches deleted by others: `git fetch -p --all`, `git remote prune repo_name`.
 
 ### Merge upstream
 * Switch to main branch in your working copy: `git checkout master`.
