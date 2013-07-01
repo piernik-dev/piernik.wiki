@@ -46,7 +46,7 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 
 ### Undoing things
 * Undo local modifications that are not staged: `git checkout modified_file`.
-* Undoing `git add`: `git unstage staged_file`.
+* Undoing `git add`: `git reset HEAD -- staged_file`.
 * Undoing `git commit` (or `git merge` or other commiting commands) ...
 
 ### Tips and tricks
