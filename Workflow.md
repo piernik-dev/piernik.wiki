@@ -47,7 +47,7 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 ### Undoing things
 * Undo local modifications that are not staged: `git checkout modified_file`.
 * Undoing `git add`: `git reset HEAD -- staged_file`.
-* Undoing `git commit` (or `git merge` or other commiting commands) ...
+* Undoing `git commit` (or `git merge` or other commiting commands) `git reset --soft HEAD~1`.
 
 ### Tips and tricks
 * Use [aliases](https://git.wiki.kernel.org/index.php/Aliases) or [shell completions](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) for git commands. Note that `git-completion.bash` may already exist somewhere in your Linux distribution.
