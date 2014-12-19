@@ -5,7 +5,7 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Store your SSH key.
 * Fork your branch from the [main Piernik repository](https://github.com/piernik-dev/piernik).
 * Clone local working copy from your branch `git clone git@github.com:my_username/piernik.git [destination_directory]`.
-* Add remotes:
+* Inside `destination_directory` you can add remotes:
    * Main Piernik repository: `git remote add piernik_main git@github.com:piernik-dev/piernik.git`.
    * (Optional) repositories of other users, like `git remote add gawrysz https://github.com/gawrysz/piernik`.
 
