@@ -13,6 +13,7 @@ See our [[Workflow]] page for more details.
 1. `git cherry-pick HASH`
 
 ### Tracking remote branch
+1. `git remote add piernik_main git@github.com:piernik-dev/piernik.git`
 1. `git remote add gawrysz  https://github.com/gawrysz/piernik`
 1. `git fetch gawrysz`
 1. `git checkout --track gawrysz/somewhat_interesting_branch`
