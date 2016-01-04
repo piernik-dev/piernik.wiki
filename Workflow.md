@@ -20,7 +20,7 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Wait a while and check if your pull request gets green light from Jenkins test suite.
 * If there are problems, commit fixes until Jenkins becomes happy.
 * Tip: you can leave a comment in your pull request `test this please` to trigger Jenkins to redo tests without new commits.
-* If you did some work in your `master` brnach, check how much it differs from the main repository with `git diff piernik_main/master master`.
+* If you did some work in your `master` branch, check how much it differs from the main repository with `git diff piernik_main/master master`.
 
 ### Review pull requests
 * Look what other people have contributed.
