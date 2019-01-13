@@ -1,6 +1,6 @@
-Welcome to the piernik wiki!
+Welcome to the Piernik Wiki!
 
-Configure main piernik repo as a source of updates: 
+Configure main Piernik repo as a source of updates: 
 `git remote add piernik_main git@github.com:piernik-dev/piernik.git`
 
 Synchronize local master branch with main repo: 
