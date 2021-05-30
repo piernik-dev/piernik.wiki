@@ -26,5 +26,3 @@ See our [[Workflow]] page for more details.
 1. `git rebase master`
 
 ### [[Known gfortran bugs that may affect Piernik]]
-
-### [[Missing features]]
