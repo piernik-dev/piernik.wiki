@@ -28,7 +28,7 @@ First diagnosed for `mcrtest` problem at [7fa5a948a](../tree/7fa5a948ab804e354fd
 
 ### `-fexpensive-optimizations`
 
-When the compiler complains about the statement `where (this%has_dir(:))` in `domain.F90` triggered by `-Wmaybe-uninitialized` try to reduce optimisation level and recompile with `-O1`. If the problem disappears, then adding `-fno-expensive-optimizations` most likely will solve the problem with spurious warning.
+When the compiler complains about the statement `where (this%has_dir(:))` in `domain.F90` triggered by `-Wmaybe-uninitialized` one may try to reduce optimisation level and recompile with `-O1`. If the problem disappears then adding `-fno-expensive-optimizations` most likely will solve the problem with spurious warning.
 
-This one is harmless and a bit tricky. At least I wasn't able to get the warning with `-O1` and all known flags implied by `-O2`. The flag `-fno-expensive-optimizations` was added to some compiler configurations in PR [#567](../issues/567).
+This one is harmless and a bit tricky. At least I wasn't able to get the warning with `-O1` and all known flags implied by `-O2`. The flag `-fno-expensive-optimizations` was added to some compiler configurations in PR [#567](../issues/567) as a default.
 
