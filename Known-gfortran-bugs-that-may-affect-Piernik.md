@@ -12,7 +12,7 @@ Most often we just specify `-O3` or `-O2` without thinking much about what these
 
 To find out detailed list of optimisation flags for e.g. `-O2` one may use a call `gfortran -Q -O2 --help=optimizers`. Then one may execute similar call for `-O1` and compare the outputs. There may be plenty of options differing consecutive optimisation levels but usually only one is _guilty_. You may add them all together with known, safe optimisation level to the `Makefile` inside the object directory of your setup and now bisection strategy is your best friend. After few recompilations you may find which `-f<option>` has to be replaced by `-fno-<option>`.
 
-## Known problems with `gfortran 10.x`
+## Known problems with `gfortran 10.x` and newer
 
 ### `-ftree-pre`
 
