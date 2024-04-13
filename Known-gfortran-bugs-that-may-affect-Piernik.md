@@ -34,4 +34,4 @@ This one is harmless and a bit tricky. At least I wasn't able to get the warning
 
 ### `-fipa-cp-clone`
 
-This one is implied by `-O3` and may cause the compiler to complain about some statement in `initionized` triggered by `-Wmaybe-uninitialized` (similar to `-fexpensive-optimizations` above). Also fixed in PR [#567](../issues/567).
+This one is implied by `-O3` and may cause the compiler to complain about some statement in `initionized` triggered by `-Wmaybe-uninitialized` (similar to `-fexpensive-optimizations` above). Also fixed in PR [#567](../issues/567) by adding `-fno-ipa-cp-clone` to defaults.
