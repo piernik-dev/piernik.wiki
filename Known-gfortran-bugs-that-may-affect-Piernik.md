@@ -32,3 +32,6 @@ When the compiler complains about the statement `where (this%has_dir(:))` in `do
 
 This one is harmless and a bit tricky. At least I wasn't able to get the warning with `-O1` and all known flags implied by `-O2`. The flag `-fno-expensive-optimizations` was added to some compiler configurations in PR [#567](../issues/567) as a default.
 
+### `-fipa-cp-clone`
+
+This one is implied by `-O3` and may cause the compiler to complain about some statement in `initionized` triggered by `-Wmaybe-uninitialized` (similar to `-fexpensive-optimizations` above). Also fixed in PR [#567](../issues/567).
