@@ -18,7 +18,7 @@ Fedora 37 | gfortran 12.3.1 | openmpi-4.1.4-6.fc37 | OK.
   | ifx 2024.2.0 20240602 | intel-oneapi-mpi-2021.13-2021.13.0-718 | Crashing.
 Fedora 40 | gfortran 14.1.1 | openmpi-5.0.2-2.fc40 | Works only for some configurations. It cannot grind the standard benchmarking set (crashing a lot on strong scaling, required weird patch to dot.F90 or limiting to `-O1` optimization level). Seem to be a problem related to the compiler's optimization switches, however none of the switches implied by `-O2` and listed by `gfortran -Q --help=optimizers -O2` seem to be related to it. Are there some hidden options in gcc?
   |   | mpich-4.1.2-14.fc40 | Doesn't work, even single thread doesn't run.
-  | gfortran 14.2.1 | openmpi-5.0.2-2.fc40 or mpich-4.1.2-14.fc40 | OK
+  | gfortran 14.2.1 | openmpi-5.0.2-2.fc40 or mpich-4.1.2-14.fc40 | (same as gfortran 14.1.1 with openmpi-5.0.2-2.fc40)
 Arch | gfortran 14.1.1 | openmpi-5.0.4 | Same problems like on Fedora 40 with gfortran 14.1.1 
   | gfortran 14.2.1 | openmpi-5.0.5 | (same as above)
   | gfortran 14.1.1 | openmpi-4.1.6 (compiled by the user) | OK
