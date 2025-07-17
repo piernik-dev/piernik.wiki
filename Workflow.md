@@ -59,6 +59,6 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * `gitk --all` will show you graph of all commits with local and remote branches as well as stashes.
 * `git log` can also print graphs when called with appropriate switches.
 * Use [`git stash save "unfinished_work"`](http://git-scm.com/book/en/Git-Tools-Stashing) when you're not ready to commit and want to save your work-in-progress. Stash is also useful if you're not sure to which branch you want to commit some particular changeset.
-* Use [`git bisect`](https://www.kernel.org/pub/software/scm/git/docs/git-bisect.html) to find when something was broken if you know it was working long, long time ago and hasn't been checked by tests run by Jenkins.
+* Use [`git bisect`](https://www.kernel.org/pub/software/scm/git/docs/git-bisect.html) to find when something was broken if you know it was working long, long time ago.
 * Use `git cherry-pick` if you think there is something valuable in an rejected pull request or an abandoned branch.
 * Use private branch (say `git checkout amazing_stuff; git checkout -b amazing_stuff_DEBUG`) to keep pieces of code used for debugging (i.e. extra write statements), rebase it whenever you commit to the main branch, delete after you've done with the main branch.
