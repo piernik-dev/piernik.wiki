@@ -14,12 +14,15 @@ We suggest to follow the guidelines below to make all our lives easier while dev
 * Create a new branch and switch to it: `git checkout -b feature_or_issue`.
 * Edit, add/remove files, compile and test your changes.
 * When you finish some part of work, commit it to the local repository: `git commit -am "first commit"` (`-a` automatically adds all modified files).
-* For each logical part of your work edit, add/remove files, compile and test your changes, then `git commit -m "more work ..."`.
+* For each logical part of your work edit, add/remove files, compile and test your changes, then `git commit -m "more work ..."`. Avoid unnecessary changes, minimize the impact to the core Piernik files.
 * When you're ready to make your branch public, push it to your GitHub repository: `git push --set-upstream origin feature_or_issue`.
-* If you think your work is finished, file pull request from GitHub interface; if it is more than one commit, don't forget to describe the point of your pull request. Make sure that the changeset of your pull request matches what you intended to push upstream.
-* Wait a while and check if your pull request gets green light from Jenkins test suite.
-* If there are problems, commit fixes until Jenkins becomes happy.
-* Tip: you can leave a comment in your pull request `test this please` to trigger Jenkins to redo tests without new commits.
+* If you think your work is finished, run all the CI tests. These tests used to be executed on the Jenkins server, now all are available via `make`.
+    * `make CI` – Executes all tests from categories _QA_, _artifacts_ and _gold_ sequentially (unless some error breaks execution).
+    * `make -j CI` – Does the same thing, just in parallel. It loves a lot of CPU cores and a lot of RAM.
+    * `make help` – Tells which tests belong to which category.
+    Try to make all these happy – it is worth to fix all warnings too. 
+* File pull request from GitHub interface; if it is more than one commit, don't forget to describe the point of your pull request. Make sure that the changeset of your pull request matches what you intended to push upstream.
+* Wait a while for a positive review from some experienced PDT members.
 * If you did some work in your `master` branch, check how much it differs from the main repository with `git diff piernik_main/master master`.
 
 ### Review pull requests
