@@ -35,3 +35,7 @@ This one is harmless and a bit tricky. At least I wasn't able to get the warning
 ### `-fipa-cp-clone`
 
 This one is implied by `-O3` and may cause the compiler to complain about some statement in `initionized` triggered by `-Wmaybe-uninitialized` (similar to `-fexpensive-optimizations` above). Also fixed in PR [#567](../issues/567) by adding `-fno-ipa-cp-clone` to defaults.
+
+## Known problems with `gfortran 16.1.1 20260501`
+
+Occasionally can produce wrong code for `array4d_span_one_var_ijkse` function causing SIGSEGV in several CI targets (`IOv2`, `Jeans`, `3body`, all golds).
