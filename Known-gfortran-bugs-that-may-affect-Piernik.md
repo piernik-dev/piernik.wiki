@@ -39,3 +39,5 @@ This one is implied by `-O3` and may cause the compiler to complain about some s
 ## Known problems with `gfortran 16.1.1 20260501`
 
 On Fedora 44 it started to produce wrong code for `array4d_span_one_var_ijkse` function causing SIGSEGV in several CI targets (`IOv2`, `Jeans`, `3body`, all golds). Apparently the `-fcheck=bounds` is responsible for producing the faulty code. This option is useful for developing and debugging and all runtime checks should be disabled for production runs.
+
+Disappeared in `gfortran 16.1.1 20260515`.
